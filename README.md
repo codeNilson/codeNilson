@@ -1,16 +1,15 @@
 ### Oi, eu sou o Denilson 👋
 
-Sou de Fortaleza e trabalho na Prefeitura, na Secretaria de Infraestrutura.
 Programo porque gosto: a maior parte do que está aqui nasceu para resolver
-um problema meu, do meu setor ou dos meus amigos.
+algum problema do dia a dia, meu ou de quem está perto de mim.
 
 **Por aqui você encontra**
-- Ferramentas que uso no trabalho para não perder prazo de contrato
-- Bots e apps que fiz para o meu grupo de amigos
-- Experimentos com IA, como servidores MCP
-- Projetos antigos de quando eu estava aprendendo, guardados com carinho
+- Ferramentas para organizar o trabalho
+- Bots e apps para os amigos
+- Experimentos com IA
+- Projetos antigos de quando eu estava aprendendo
 
-**Fora do código:** jogos (Valorant, board games), e de vez em quando
-uma ideia nova que talvez eu termine. 😅
+**Fora do código:** jogos, e de vez em quando uma ideia nova
+que talvez eu termine. 😅
 
 📫 [LinkedIn](https://www.linkedin.com/in/fcodenilson/) · fcodenilson@gmail.com
